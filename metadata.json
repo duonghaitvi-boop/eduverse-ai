@@ -1,0 +1,8 @@
+{
+  "name": "EduVerse AI",
+  "description": "A smart learning platform combining AI tutoring, social networking, gamification, and Discord-style collaboration.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
